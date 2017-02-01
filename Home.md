@@ -2,6 +2,9 @@ Welcome to the Organizational Behavior Course
 
 Week 1 Lecture Script  <https://drive.google.com/open?id=0BxOPPpbcYMwzM2IwMkdKeHg1QUZKUnp4RGZSMURLb2RJQzN3)
 
+Book 1 : Blink ( The Power of Thinking without Thinking, by Malcolm Gladwell ) <http://www.course-notes.org/files/uploads/english/blink.pdf>
+Book 2 : Nudge ( Improving Decisions About Health, Wealth, and
+Happiness (2009), by Richard H. Thaler )
 
 #####COURSE SYLLABUS
 ``Welcome to the Organizational Behavior wiki!
